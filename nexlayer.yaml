@@ -1,0 +1,15 @@
+application:
+  name: cloudreve
+  pods:
+  - name: app
+    image: cloudreve/cloudreve:latest
+    path: /
+    servicePorts:
+    - 5212
+    volumes:
+    - name: cloudreve-uploads
+      mountPath: /cloudreve/uploads
+      size: 20Gi
+    - name: cloudreve-data
+      mountPath: /cloudreve/data
+      size: 5Gi
