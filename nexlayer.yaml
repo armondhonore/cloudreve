@@ -2,7 +2,7 @@ application:
   name: cloudreve
   pods:
   - name: app
-    image: cloudreve/cloudreve:latest
+    image: mirror.gcr.io/cloudreve/cloudreve:latest
     path: /
     servicePorts:
     - 5212
